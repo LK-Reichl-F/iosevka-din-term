@@ -1,0 +1,72 @@
+@font-face {
+	font-family: 'Iosevka DIN Term Web';
+	src: url('fonts/IosevkaDINTerm-Regular.woff2') format('woff2');
+	font-weight: 400;
+	font-stretch: normal;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Iosevka DIN Term Web';
+	src: url('fonts/IosevkaDINTerm-Bold.woff2') format('woff2');
+	font-weight: 700;
+	font-stretch: normal;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Iosevka DIN Term Web';
+	src: url('fonts/IosevkaDINTerm-Italic.woff2') format('woff2');
+	font-weight: 400;
+	font-stretch: normal;
+	font-style: italic;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Iosevka DIN Term Web';
+	src: url('fonts/IosevkaDINTerm-BoldItalic.woff2') format('woff2');
+	font-weight: 700;
+	font-stretch: normal;
+	font-style: italic;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Iosevka DIN Term Web';
+	src: url('fonts/IosevkaDINTerm-Extended.woff2') format('woff2');
+	font-weight: 400;
+	font-stretch: expanded;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Iosevka DIN Term Web';
+	src: url('fonts/IosevkaDINTerm-ExtendedBold.woff2') format('woff2');
+	font-weight: 700;
+	font-stretch: expanded;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Iosevka DIN Term Web';
+	src: url('fonts/IosevkaDINTerm-ExtendedItalic.woff2') format('woff2');
+	font-weight: 400;
+	font-stretch: expanded;
+	font-style: italic;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Iosevka DIN Term Web';
+	src: url('fonts/IosevkaDINTerm-ExtendedBoldItalic.woff2') format('woff2');
+	font-weight: 700;
+	font-stretch: expanded;
+	font-style: italic;
+	font-display: swap;
+}
+

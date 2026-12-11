@@ -1,0 +1,6 @@
+# Iosevka-Quellen, Build-Werkzeuge und Build-Ergebnisse (holt/erzeugt build.sh)
+/src/
+
+# Vorlagen und Arbeitsbilder, die nicht veröffentlicht werden dürfen
+/DIN-Vorlage.gif
+/vergleich-din1451.png

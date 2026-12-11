@@ -3,6 +3,7 @@
 Eine Variante der Programmierschrift [Iosevka](https://github.com/be5invis/Iosevka) im Stil der DIN 1451 Mittelschrift, gemacht für Terminal und Code-Editor.
 
 *A monospaced variant of Iosevka modelled on the German DIN 1451 Mittelschrift, for terminals and code editors.*
+**English version of this README: [README.en.md](README.en.md)**
 
 ![Vorschau der Schrift](vorschau.png)
 
